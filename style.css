@@ -1,0 +1,152 @@
+/* Common styles for the Athlete's Cafe-inspired site */
+/* Define color palette similar to the reference site */
+:root {
+  --bg-color: #f5efe8; /* light beige background */
+  --header-bg: #dbc6a6; /* slightly darker beige for header */
+  --nav-active: #a57c53; /* brown tone for active nav */
+  --nav-hover: #c5a37e; /* lighter brown on hover */
+  --card-bg: #ffffff; /* white for cards */
+  --text-color: #4a3b2f; /* dark brown text */
+  --border-color: #e5d8c7; /* soft border */
+  --button-bg: #a57c53;
+  --button-text: #ffffff;
+  --button-hover: #c5a37e;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+header {
+  background-color: var(--header-bg);
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .title {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+nav a:hover {
+  background-color: var(--nav-hover);
+  color: #fff;
+}
+
+nav a.active {
+  background-color: var(--nav-active);
+  color: #fff;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: var(--button-hover);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+table th {
+  background-color: var(--header-bg);
+  color: var(--text-color);
+}
+
+/* Utilities */
+.flex {
+  display: flex;
+  gap: 16px;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-2 {
+  margin-bottom: 10px;
+}
+
+.mt-2 {
+  margin-top: 10px;
+}
+
+/* Chart container responsive */
+.chart-container {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  flex: 1 1 300px;
+  min-width: 260px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
